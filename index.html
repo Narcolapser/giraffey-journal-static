@@ -3,10 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Giraffey Journal - Make a Journal Fast</title>
+    <title>Giraffey Journal - Make your Journal. Start your plans.</title>
     <meta
       name="description"
-      content="Giraffey Journal helps you design and print a physical bullet journal quickly."
+      content="Giraffey Journal generates clean, printable bullet journal pages so you spend less time drawing layouts and more time planning."
     />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -15,6 +15,7 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="styles.css" />
+    <script src="scripts/carousel.js" defer></script>
   </head>
   <body>
     <div class="page">
@@ -27,15 +28,16 @@
         </nav>
         <div class="hero-content">
           <div class="hero-text">
-            <p class="eyebrow">Build a physical journal in under an hour</p>
-            <h1>Turn focus into paper.</h1>
+            <p class="eyebrow">Make your Journal. Start your plans.</p>
+            <h1>Giraffey Journal</h1>
             <p class="lead">
-              Giraffey Journal helps you design, lay out, and export a printable
-              bullet journal so you can spend your energy on the work that
-              matters.
+              Bullet journaling should help you move forward, not slow you down.
+              Giraffey Journal generates clean, printable bullet journal pages
+              so you spend less time drawing layouts and more time planning,
+              tracking, and doing.
             </p>
             <div class="hero-actions">
-              <a class="primary" href="#start">See how it works</a>
+              <a class="primary" href="#start">Start making now</a>
               <a class="secondary" href="https://app.giraffeyjournal.com"
                 >Go to the app</a
               >
@@ -70,197 +72,263 @@
           <div>
             <h2>What is Giraffey Journal?</h2>
             <p>
-              I love bullet journals. I love keeping track of what I decide to
-              do. Using it as a tool to keep me focused and say no to good
-              things while I do great things. But bullet journals can take a
-              long time to make. It is a serious danger that you could spend
-              more time making bullet journals than you do using the journals to
-              help you accomplish tasks. Over the years I wrote software that
-              helped me make my journals quickly. Eventually I decided that
-              maybe this software could be of help to others. So I polished it
-              up and that is what became Giraffey Journal. If you know what you
-              want you can create a journal in less than an hour.
+              Track habbits, record achievements, see your progress! Giraffey
+              Journal creates cleaned, printable layouts to help you make a
+              fantastic bullet journal.
+            </p>
+            <p>
+              New layouts are added regularly. Have an idea for one? Send
+              suggestions to
+              <a href="mailto:suggestions@giraffeyjournal.com"
+                >suggestions@giraffeyjournal.com</a
+              >.
             </p>
           </div>
-          <div class="media-card">
-            <svg
-              viewBox="0 0 520 360"
-              role="img"
-              aria-label="Placeholder illustration for journal planning"
-            >
-              <defs>
-                <linearGradient id="grad1" x1="0" x2="1" y1="0" y2="1">
-                  <stop offset="0%" stop-color="#ffe3c6" />
-                  <stop offset="100%" stop-color="#ffd0a5" />
-                </linearGradient>
-              </defs>
-              <rect width="520" height="360" rx="28" fill="url(#grad1)" />
-              <circle cx="110" cy="120" r="46" fill="#f7b36a" />
-              <rect x="180" y="90" width="260" height="24" rx="12" fill="#f7b36a" />
-              <rect x="180" y="140" width="220" height="20" rx="10" fill="#f29d4b" />
-              <rect x="80" y="210" width="340" height="24" rx="12" fill="#f29d4b" />
-              <rect x="80" y="255" width="260" height="18" rx="9" fill="#f7b36a" />
-              <text x="80" y="320" fill="#9c4f00" font-size="18">
-                Placeholder: planning visuals
-              </text>
-            </svg>
+          <div class="media-card media-carousel">
+            <div class="carousel" data-carousel>
+              <div class="carousel-track" data-carousel-track>
+                <div class="carousel-slide">
+                  <img
+                    src="assets/picture%20year%20in%20pixels.jpg"
+                    alt="Year in pixels journal layout"
+                  />
+                </div>
+                <div class="carousel-slide">
+                  <img
+                    src="assets/screen%20shot%20daily%20planner.png"
+                    alt="Daily planner layout screenshot"
+                  />
+                </div>
+                <div class="carousel-slide">
+                  <img
+                    src="assets/picture%20daily%20planner%20used.jpg"
+                    alt="Daily planner page in use"
+                  />
+                </div>
+                <div class="carousel-slide">
+                  <img
+                    src="assets/picture%20swimming%20chart.jpg"
+                    alt="Swimming chart layout"
+                  />
+                </div>
+                <div class="carousel-slide">
+                  <img
+                    src="assets/screen%20shot%20running%20chart.png"
+                    alt="Running chart layout screenshot"
+                  />
+                </div>
+              </div>
+              <div class="carousel-controls">
+                <button class="carousel-button" data-carousel-prev aria-label="Previous slide">
+                  Prev
+                </button>
+                <div class="carousel-dots" data-carousel-dots></div>
+                <button class="carousel-button" data-carousel-next aria-label="Next slide">
+                  Next
+                </button>
+              </div>
+            </div>
           </div>
         </section>
 
         <section class="split reveal">
-          <div>
-            <h2>What is Giraffey Journal not?</h2>
-            <p>
-              It is not itself a tracker app. You cannot check off things. You
-              cannot see your history. It is a tool to help you make a physical
-              paper journal that you write in with pen and pencil.
-            </p>
+          <div class="media-card media-carousel">
+            <div class="carousel" data-carousel>
+              <div class="carousel-track" data-carousel-track>
+                <div class="carousel-slide">
+                  <img
+                    src="assets/screen%20shot%20icon%20list.png"
+                    alt="Icon list layout screenshot"
+                  />
+                </div>
+                <div class="carousel-slide">
+                  <img
+                    src="assets/screen%20shot%20daily%20planner.png"
+                    alt="Daily planner layout screenshot"
+                  />
+                </div>
+                <div class="carousel-slide">
+                  <img
+                    src="assets/screen%20shot%20year%20in%20pixels.png"
+                    alt="Year in pixels layout screenshot"
+                  />
+                </div>
+                <div class="carousel-slide">
+                  <img
+                    src="assets/screen%20shot%20multi%20graph.png"
+                    alt="Multi graph layout screenshot"
+                  />
+                </div>
+                <div class="carousel-slide">
+                  <img
+                    src="assets/screen%20shot%20weekly%20planner.png"
+                    alt="Weekly planner layout screenshot"
+                  />
+                </div>
+              </div>
+              <div class="carousel-controls">
+                <button class="carousel-button" data-carousel-prev aria-label="Previous slide">
+                  Prev
+                </button>
+                <div class="carousel-dots" data-carousel-dots></div>
+                <button class="carousel-button" data-carousel-next aria-label="Next slide">
+                  Next
+                </button>
+              </div>
+            </div>
           </div>
-          <div class="media-card">
-            <svg
-              viewBox="0 0 520 360"
-              role="img"
-              aria-label="Placeholder illustration for paper and pen"
-            >
-              <defs>
-                <linearGradient id="grad2" x1="0" x2="1" y1="1" y2="0">
-                  <stop offset="0%" stop-color="#c6f1ff" />
-                  <stop offset="100%" stop-color="#9ed8f2" />
-                </linearGradient>
-              </defs>
-              <rect width="520" height="360" rx="28" fill="url(#grad2)" />
-              <rect x="90" y="70" width="240" height="220" rx="18" fill="#ffffff" />
-              <rect x="120" y="110" width="180" height="12" rx="6" fill="#9ed8f2" />
-              <rect x="120" y="145" width="160" height="12" rx="6" fill="#7fc4e6" />
-              <rect x="120" y="180" width="150" height="12" rx="6" fill="#9ed8f2" />
-              <rect x="280" y="120" width="140" height="16" rx="8" fill="#7fc4e6" />
-              <rect x="300" y="160" width="120" height="14" rx="7" fill="#5fb0d8" />
-              <text x="110" y="320" fill="#2a5873" font-size="18">
-                Placeholder: paper tools
-              </text>
-            </svg>
+          <div>
+            <h2>Clear layouts, ready to print</h2>
+            <p>
+              Bullet journaling is powerful, but drawing the same layouts again
+              and again can get tedious. Giraffey Journal generates clean,
+              dependable layouts so you can focus on using your journal.
+            </p>
           </div>
         </section>
 
         <section class="stack reveal">
-          <h2>What does it look like?</h2>
-          <p>Here are some pictures of some of my journals.</p>
+          <h2>Giraffey Journal - How I Make My Journals</h2>
+          <p>
+            I love bullet journals. They help me stay focused, keep track of
+            what I've decided to do, and make room for the things that matter
+            most.
+          </p>
+          <p>
+            But I got tired of drawing the same layouts again and again. It took
+            time, and it was easy to make mistakes.
+          </p>
+          <p>
+            So I did what any programmer would do: I wrote some software to
+            generate my journal pages.
+          </p>
+          <p>
+            Over the years I refined the tool as I used it and discovered ways
+            to improve it. Eventually I decided to make a bullet journal with a
+            new goal--share the software with others. In fact, creating this
+            site was literally a checkbox in one of my own journals.
+          </p>
+          <p>That project eventually became <strong>Giraffey Journal</strong>.</p>
+          <p>
+            Because it grew out of my own workflow, the tool is a little
+            opinionated. I was heavily inspired by
+            <a href="https://www.youtube.com/watch?v=NVGuFdX5guE"
+              >CGP Gray's video on Themes</a
+            , so the journals are optimized for shorter spans--usually one to
+            four months at a time--and designed to print, fold, and use right
+            away.
+          </p>
+          <p>
+            I'm sharing it now completely free to use. It's a small hobby
+            project that grew out of my own journaling workflow, and I hope it
+            proves useful to others.
+          </p>
+        </section>
+
+        <section class="stack reveal">
+          <h2>Feature Highlight</h2>
           <div class="gallery">
             <div class="media-card">
-              <svg viewBox="0 0 320 220" role="img" aria-label="Journal photo">
-                <rect width="320" height="220" rx="20" fill="#ffd9d0" />
-                <rect x="40" y="40" width="240" height="20" rx="10" fill="#f7a59a" />
-                <rect x="40" y="80" width="200" height="14" rx="7" fill="#f7a59a" />
-                <rect x="40" y="110" width="220" height="14" rx="7" fill="#e88a7f" />
-                <text x="40" y="180" fill="#a3473f" font-size="16">
-                  Placeholder: journal spread
-                </text>
-              </svg>
+              <h3>Fully Customizable</h3>
+              <p>Create pages that match your workflow.</p>
             </div>
             <div class="media-card">
-              <svg viewBox="0 0 320 220" role="img" aria-label="Journal photo">
-                <rect width="320" height="220" rx="20" fill="#d8f3d0" />
-                <rect x="50" y="50" width="180" height="14" rx="7" fill="#8ccf7e" />
-                <rect x="50" y="80" width="210" height="14" rx="7" fill="#75c469" />
-                <rect x="50" y="110" width="160" height="14" rx="7" fill="#8ccf7e" />
-                <text x="50" y="180" fill="#3c6b33" font-size="16">
-                  Placeholder: monthly layout
-                </text>
-              </svg>
+              <h3>Print-Optimized</h3>
+              <p>Clean layouts designed to print perfectly.</p>
             </div>
             <div class="media-card">
-              <svg viewBox="0 0 320 220" role="img" aria-label="Journal photo">
-                <rect width="320" height="220" rx="20" fill="#fce7b5" />
-                <rect x="50" y="52" width="200" height="14" rx="7" fill="#f0b645" />
-                <rect x="50" y="82" width="150" height="14" rx="7" fill="#f0b645" />
-                <rect x="50" y="112" width="190" height="14" rx="7" fill="#de9f30" />
-                <text x="50" y="180" fill="#8a5b14" font-size="16">
-                  Placeholder: weekly spread
-                </text>
-              </svg>
+              <h3>Fast</h3>
+              <p>Generate pages in seconds.</p>
+            </div>
+            <div class="media-card">
+              <h3>Minimal</h3>
+              <p>No clutter, no distractions.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="stack reveal">
+          <h2>How it works</h2>
+          <div class="gallery">
+            <div class="media-card">
+              <h3>Create a journal</h3>
+              <p>
+                Start by creating a new journal. Give it a name and choose a
+                date range to define the scope of your journal.
+              </p>
+            </div>
+            <div class="media-card">
+              <h3>Add pages</h3>
+              <p>
+                Inside your journal, add pages using the + button. Choose a
+                layout, customize it, and Giraffey Journal will guide you
+                through the rest.
+              </p>
+            </div>
+            <div class="media-card">
+              <h3>Export your journal</h3>
+              <p>
+                When you're ready, export your journal as a PDF. You can track
+                the export progress and download it once it's ready to print.
+              </p>
+            </div>
+            <div class="media-card">
+              <h3>Use variables (advanced)</h3>
+              <p>
+                Variables let you define values once--like date ranges or
+                labels--and reuse them across pages. This keeps your journal
+                consistent and helps prevent mistakes.
+              </p>
             </div>
           </div>
         </section>
 
         <section class="split reveal">
+          <div class="media-card media-carousel">
+            <div class="carousel" data-carousel>
+              <div class="carousel-track" data-carousel-track>
+                <div class="carousel-slide">
+                  <img
+                    src="assets/picture%20pair%20of%20journals.jpg"
+                    alt="Pair of printed journals"
+                  />
+                </div>
+                <div class="carousel-slide">
+                  <img src="assets/picture%20dnd.jpg" alt="DND journal layout" />
+                </div>
+                <div class="carousel-slide">
+                  <img
+                    src="assets/picture%20hours%20gardening.jpg"
+                    alt="Hours gardening tracker"
+                  />
+                </div>
+                <div class="carousel-slide">
+                  <img
+                    src="assets/picture%20lucy%20time.jpg"
+                    alt="Lucy time tracker"
+                  />
+                </div>
+                <div class="carousel-slide">
+                  <img
+                    src="assets/picture%202023%20themes.jpg"
+                    alt="2023 themes spread"
+                  />
+                </div>
+              </div>
+              <div class="carousel-controls">
+                <button class="carousel-button" data-carousel-prev aria-label="Previous slide">
+                  Prev
+                </button>
+                <div class="carousel-dots" data-carousel-dots></div>
+                <button class="carousel-button" data-carousel-next aria-label="Next slide">
+                  Next
+                </button>
+              </div>
+            </div>
+          </div>
           <div>
-            <h2>How do I use it?</h2>
-            <p>
-              Giraffey Journal is currently very opinionated on how you make
-              journals. This comes from it being a tool to help me accomplish my
-              journal. I would love feedback
-              <a href="mailto:suggestions@giraffeyjournal.com"
-                >(suggestions@giraffeyjournal.com)</a
-              >. But for now it works like this:
-            </p>
-            <ol class="steps">
-              <li>Create a journal</li>
-              <li>Create a page in that journal</li>
-              <li>Select the layout for that page</li>
-              <li>Fill in the variables for that page</li>
-              <li>Repeat steps 2-4 until you have all your pages</li>
-              <li>Export your finished journal</li>
-              <li>Bind it with thread and you have a journal</li>
-            </ol>
-            <p>
-              Giraffey Journal assumes you will print your journal on 8.5x11
-              pages and fold them in half hamburger. It assumes you will have
-              journals between 2-4 months in length. There are a number of
-              assumptions that I am not even aware of. More options may come
-              later, but this is a start.
-            </p>
-          </div>
-          <div class="media-card">
-            <svg
-              viewBox="0 0 520 360"
-              role="img"
-              aria-label="Placeholder illustration for binding process"
-            >
-              <defs>
-                <linearGradient id="grad3" x1="0" x2="1" y1="0" y2="1">
-                  <stop offset="0%" stop-color="#e0ddff" />
-                  <stop offset="100%" stop-color="#c7c2ff" />
-                </linearGradient>
-              </defs>
-              <rect width="520" height="360" rx="28" fill="url(#grad3)" />
-              <rect x="90" y="80" width="260" height="200" rx="18" fill="#ffffff" />
-              <rect x="120" y="120" width="210" height="16" rx="8" fill="#c7c2ff" />
-              <rect x="120" y="155" width="180" height="16" rx="8" fill="#b4adff" />
-              <rect x="120" y="190" width="150" height="16" rx="8" fill="#c7c2ff" />
-              <rect x="120" y="225" width="200" height="16" rx="8" fill="#b4adff" />
-              <circle cx="380" cy="160" r="44" fill="#b4adff" />
-              <text x="90" y="320" fill="#4c4aa8" font-size="18">
-                Placeholder: binding steps
-              </text>
-            </svg>
-          </div>
-        </section>
-
-        <section class="split reveal">
-          <div>
-            <h2>How much does it cost?</h2>
-            <p>
-              Giraffey Journal is a free utility right now. It may have a
-              premium version someday if lots of people like it and I need to
-              cover the cost of running the site. But I promise it will never
-              have ads. I hate ads. If you would like to support the site, you
-              can donate via Ko-fi (link coming soon).
-            </p>
-          </div>
-          <div class="media-card accent">
-            <svg
-              viewBox="0 0 520 360"
-              role="img"
-              aria-label="Placeholder illustration for donation"
-            >
-              <rect width="520" height="360" rx="28" fill="#0e2f2a" />
-              <rect x="90" y="90" width="340" height="80" rx="40" fill="#2d7a6f" />
-              <rect x="120" y="130" width="280" height="16" rx="8" fill="#c8f2e8" />
-              <circle cx="140" cy="220" r="50" fill="#f2c94c" />
-              <text x="210" y="230" fill="#c8f2e8" font-size="18">
-                Placeholder: support card
-              </text>
-            </svg>
+            <h2>What does it look like?</h2>
+            <p>Here are some pictures of some of my journals.</p>
           </div>
         </section>
 
@@ -273,16 +341,41 @@
         </section>
 
         <section class="stack reveal">
-          <h2>Recommended watching</h2>
-          <p>
-            CGP Gray's video on themes:
-            <a
-              href="https://www.youtube.com/watch?v=NVGuFdX5guE"
-              target="_blank"
-              rel="noreferrer"
-              >YouTube link</a
-            >
-          </p>
+          <h2>Frequently Asked Questions</h2>
+          <div class="gallery">
+            <div class="media-card">
+              <h3>Do I need design skills?</h3>
+              <p>Nope! The layouts come pre-defined. All you need to do is tweak the values.</p>
+            </div>
+            <div class="media-card">
+              <h3>Can I print in A4/A5?</h3>
+              <p>
+                Not currently. This tool was originally built for my needs and
+                my needs were pages printed in letter. If there is interest in
+                printing A4/A5 it could be arranged though!
+              </p>
+            </div>
+            <div class="media-card">
+              <h3>How is this free?</h3>
+              <p>
+                This is a hobby tool I wrote for my own use. I decided to make
+                it available to all for free for the experience of setting up a
+                SaaS offering. It's still not something I would feel right
+                charging people for. It needs a lot of polish yet. But if you
+                would like to support me on
+                <a href="https://ko-fi.com/narcolapser">ko-fi</a>.
+              </p>
+            </div>
+            <div class="media-card">
+              <h3>What is it?</h3>
+              <p>
+                An all in one bullet journal maker, exporter, celebrator for
+                people who love tracking habbits but doing so on physical paper
+                that they can keep with them forever and ever and doesn't have
+                ads and because of that is the awesomenessest.
+              </p>
+            </div>
+          </div>
         </section>
       </main>
 

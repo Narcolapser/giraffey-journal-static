@@ -221,6 +221,11 @@ p {
   box-shadow: var(--shadow);
 }
 
+.media-carousel {
+  padding: 16px;
+  overflow: hidden;
+}
+
 .media-card svg {
   width: 100%;
   height: auto;
@@ -229,6 +234,91 @@ p {
 
 .media-card.accent {
   background: var(--ink);
+}
+
+.carousel {
+  display: grid;
+  gap: 16px;
+  user-select: none;
+}
+
+.carousel-track {
+  display: flex;
+  transform: translateX(0);
+  transition: transform 0.45s ease;
+  touch-action: pan-y;
+  cursor: grab;
+}
+
+.carousel.is-dragging .carousel-track {
+  cursor: grabbing;
+  transition: none;
+}
+
+.carousel-slide {
+  min-width: 100%;
+  padding: 4px;
+}
+
+.carousel-slide img {
+  width: 100%;
+  height: clamp(220px, 38vw, 360px);
+  object-fit: contain;
+  object-position: center;
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 16px 30px rgba(16, 12, 8, 0.1);
+  user-select: none;
+}
+
+.carousel-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.carousel-button {
+  border: 1.5px solid rgba(16, 12, 8, 0.2);
+  background: #fffaf2;
+  color: var(--text);
+  padding: 10px 16px;
+  border-radius: 999px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.carousel-button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 12px 24px rgba(16, 12, 8, 0.12);
+}
+
+.carousel-dots {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.carousel-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  border: none;
+  background: rgba(16, 12, 8, 0.2);
+  cursor: pointer;
+  padding: 0;
+}
+
+.carousel-dot.is-active {
+  background: var(--accent);
+  transform: scale(1.2);
+}
+
+.carousel-button:focus-visible,
+.carousel-dot:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
 }
 
 .steps {
