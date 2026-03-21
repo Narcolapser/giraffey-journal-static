@@ -376,6 +376,18 @@ p {
     padding-top: 32px;
   }
 
+  .split {
+    grid-template-columns: 1fr;
+  }
+
+  .split > :not(.media-card) {
+    order: 1;
+  }
+
+  .split > .media-card {
+    order: 2;
+  }
+
   .hero-actions {
     flex-direction: column;
     align-items: stretch;
